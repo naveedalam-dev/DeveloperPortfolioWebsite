@@ -74,10 +74,10 @@ const Contact = () => {
   };
 
   const socialLinks = [
-    { icon: Github, href: "#", label: "GitHub" },
+    { icon: Github, href: "https://github.com/naveedalam-dev", label: "GitHub" },
     { icon: Linkedin, href: "#", label: "LinkedIn" },
     { icon: Twitter, href: "#", label: "Twitter" },
-    { icon: Mail, href: "mailto:alex@example.com", label: "Email" },
+    { icon: Mail, href: "mailto:contact@naveedalam.dev", label: "Email" },
   ];
 
   return (
