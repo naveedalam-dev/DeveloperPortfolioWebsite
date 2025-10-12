@@ -61,7 +61,7 @@ const EncryptButton = ({ children, onClick, className, icon }: EncryptButtonProp
       onMouseLeave={stopScramble}
       onClick={onClick}
       className={cn(
-        "group relative overflow-hidden rounded-md border-2 border-border bg-background px-8 h-11 font-medium transition-colors hover:border-primary/50",
+        "group relative overflow-hidden rounded-md border-2 border-border bg-background px-8 h-11 font-medium transition-colors hover:border-primary/50 isolate will-change-transform",
         className
       )}
     >
