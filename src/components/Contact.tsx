@@ -155,7 +155,7 @@ const Contact = () => {
                 <div className="space-y-3">
                   <div>
                     <p className="text-sm text-muted-foreground">Email</p>
-                    <p className="font-medium">alex@example.com</p>
+                    <p className="font-medium">contact@naveedalam.dev</p>
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">Availability</p>
