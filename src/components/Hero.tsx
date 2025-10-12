@@ -1,5 +1,6 @@
 import { ArrowRight, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import EncryptButton from "@/components/ui/encrypt-button";
 
 const Hero = () => {
   const scrollToContact = () => {
@@ -44,14 +45,9 @@ const Hero = () => {
               Get In Touch
               <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
             </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              onClick={scrollToPortfolio}
-              className="border-2 hover:bg-muted"
-            >
+            <EncryptButton onClick={scrollToPortfolio}>
               View My Work
-            </Button>
+            </EncryptButton>
           </div>
 
           {/* Floating elements */}
