@@ -61,9 +61,10 @@ const EncryptButton = ({ children, onClick, className, icon }: EncryptButtonProp
       onMouseLeave={stopScramble}
       onClick={onClick}
       className={cn(
-        "group relative overflow-hidden rounded-md border-2 border-border bg-background px-8 h-11 font-medium transition-colors hover:border-primary/50 isolate will-change-transform",
+        "group relative overflow-hidden rounded-md border-2 border-border bg-background px-8 h-11 font-medium transition-colors hover:border-primary/50",
         className
       )}
+      style={{ contain: "layout style" }}
     >
       <div className="relative z-10 flex items-center gap-2 justify-center">
         {icon}
@@ -82,7 +83,7 @@ const EncryptButton = ({ children, onClick, className, icon }: EncryptButtonProp
           duration: 1,
           ease: "linear",
         }}
-        className="absolute inset-0 z-0 scale-125 bg-gradient-to-t from-primary/0 from-40% via-primary/100 to-primary/0 to-60% opacity-0 transition-opacity duration-300 group-hover:opacity-20"
+        className="absolute inset-0 z-0 scale-125 bg-gradient-to-t from-primary/0 from-40% via-primary/100 to-primary/0 to-60% opacity-0 transition-opacity duration-300 group-hover:opacity-20 pointer-events-none"
       />
     </motion.button>
   );
