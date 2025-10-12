@@ -41,7 +41,7 @@ const About = () => {
                 Building Digital Experiences That Matter
               </h3>
               <p className="text-muted-foreground text-lg leading-relaxed">
-                With over 5 years of experience in mobile and web app development, 
+                With over 4+ years of experience in mobile and web app development, 
                 I specialize in creating intuitive, high-performance applications 
                 that solve real-world problems. My expertise spans across React Native, 
                 Flutter, and modern web technologies.
