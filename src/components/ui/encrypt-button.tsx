@@ -51,9 +51,8 @@ const EncryptButton = ({ children, onClick, className, icon }: EncryptButtonProp
 
   return (
     <motion.button
-      whileHover={{
-        scale: 1.025,
-      }}
+      initial="initial"
+      whileHover="hover"
       whileTap={{
         scale: 0.975,
       }}
@@ -66,23 +65,31 @@ const EncryptButton = ({ children, onClick, className, icon }: EncryptButtonProp
       )}
       style={{ contain: "layout style" }}
     >
-      <div className="relative z-10 flex items-center gap-2 justify-center">
-        {icon}
-        <span>{text}</span>
-      </div>
+      <motion.div
+        variants={{
+          initial: { scale: 1 },
+          hover: { scale: 1.025 }
+        }}
+        className="contents"
+      >
+        <div className="relative z-10 flex items-center gap-2 justify-center">
+          {icon}
+          <span>{text}</span>
+        </div>
+      </motion.div>
       <motion.span
-        initial={{
-          y: "100%",
+        variants={{
+          hover: {
+            y: ["-100%", "100%"],
+            transition: {
+              repeat: Infinity,
+              repeatType: "mirror",
+              duration: 1,
+              ease: "linear",
+            }
+          }
         }}
-        animate={{
-          y: "-100%",
-        }}
-        transition={{
-          repeat: Infinity,
-          repeatType: "mirror",
-          duration: 1,
-          ease: "linear",
-        }}
+        initial={{ y: "100%" }}
         className="absolute inset-0 z-0 scale-125 bg-gradient-to-t from-primary/0 from-40% via-primary/100 to-primary/0 to-60% opacity-0 transition-opacity duration-300 group-hover:opacity-20 pointer-events-none"
       />
     </motion.button>
