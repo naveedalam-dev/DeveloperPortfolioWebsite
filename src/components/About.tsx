@@ -4,7 +4,7 @@ import { Card } from "@/components/ui/card";
 
 const About = () => {
   const highlights = [
-    { icon: Code, label: "5+ Years", description: "Development Experience" },
+    { icon: Code, label: "4+ Years", description: "Development Experience" },
     { icon: Smartphone, label: "50+", description: "Apps Delivered" },
     { icon: Award, label: "Expert", description: "Mobile & Web Dev" },
   ];
