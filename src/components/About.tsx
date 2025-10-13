@@ -21,15 +21,12 @@ const About = () => {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             {/* Image placeholder */}
             <div className="relative">
-              <div className="aspect-square rounded-2xl bg-gradient-to-br from-primary/20 to-accent/20 overflow-hidden shadow-elevated">
-                <div className="w-full h-full flex items-center justify-center">
-                  <div className="text-center p-8">
-                    <div className="w-32 h-32 mx-auto rounded-full bg-gradient-to-br from-primary to-accent flex items-center justify-center mb-4">
-                      <Code className="w-16 h-16 text-white" />
-                    </div>
-                    <p className="text-muted-foreground">Professional Photo</p>
-                  </div>
-                </div>
+              <div className="aspect-square rounded-2xl overflow-hidden shadow-elevated">
+                <img 
+                  src="https://i.postimg.cc/rF0YVNL8/Untitled-design.png" 
+                  alt="Naveed Alam - Web Developer"
+                  className="w-full h-full object-cover"
+                />
               </div>
               {/* Decorative elements */}
               <div className="absolute -z-10 top-4 -right-4 w-full h-full rounded-2xl bg-primary/10"></div>
