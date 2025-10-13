@@ -1,6 +1,7 @@
 import { Download, Code, Smartphone, Award } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { generateCV } from "@/utils/generateCV";
 
 const About = () => {
   const highlights = [
@@ -61,13 +62,11 @@ const About = () => {
               </div>
 
               <Button 
-                asChild
+                onClick={generateCV}
                 className="bg-primary hover:bg-primary/90 text-primary-foreground"
               >
-                <a href="/Naveed-Alam-WEB-Developer-CV.pdf" download>
-                  <Download className="mr-2 h-4 w-4" />
-                  Download Resume
-                </a>
+                <Download className="mr-2 h-4 w-4" />
+                Download Resume
               </Button>
             </div>
           </div>
