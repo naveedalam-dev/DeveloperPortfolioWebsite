@@ -63,9 +63,14 @@ const About = () => {
                 ))}
               </div>
 
-              <Button className="bg-primary hover:bg-primary/90 text-primary-foreground">
-                <Download className="mr-2 h-4 w-4" />
-                Download Resume
+              <Button 
+                asChild
+                className="bg-primary hover:bg-primary/90 text-primary-foreground"
+              >
+                <a href="/Naveed-Alam-WEB-Developer-CV.pdf" download>
+                  <Download className="mr-2 h-4 w-4" />
+                  Download Resume
+                </a>
               </Button>
             </div>
           </div>
