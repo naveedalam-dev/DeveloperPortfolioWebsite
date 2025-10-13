@@ -50,9 +50,9 @@ export const generateCV = () => {
   
   doc.setFontSize(bodySize);
   doc.setFont('helvetica', 'normal');
-  doc.text('Frontend: HTML, CSS, JavaScript, React, Bootstrap', 20, yPos);
+  doc.text('Frontend: HTML, CSS, JavaScript, React, Next.js, Bootstrap', 20, yPos);
   yPos += 5;
-  doc.text('Backend: PHP, MySQL, API Integration, Node.js (basic)', 20, yPos);
+  doc.text('Backend: PHP, MySQL, API Integration, Node.js', 20, yPos);
   yPos += 5;
   doc.text('Tools: Git, VS Code, cPanel, WordPress', 20, yPos);
   yPos += 5;
